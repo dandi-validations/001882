@@ -1,0 +1,22 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-20 12:57:44,765 [    INFO] Validating 1 file
+2026-12-20 12:57:45,004 [    INFO] [1/1] sub-01/micr/sub-01_sample-01_microscopy.ome.tif.jpg: OK
+2026-12-20 12:57:45,005 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1
+By severity:
+  INFO: 1
+By validator:
+  dandi: 1
+By standard:
+  DANDI-LAYOUT: 1
+2026-12-20 12:57:45,006 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.57.42Z-3852.log
+2026-12-20 12:57:45,751 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.57.45Z-4112.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
